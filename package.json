@@ -2,7 +2,7 @@
   "name": "@hapi/somever",
   "description": "Semantic versioning rules parser",
   "version": "4.1.1",
-  "repository": "git://github.com/hapijs/somever",
+  "repository": "https://github.com/hapijs/somever",
   "main": "lib/index.js",
   "files": [
     "lib"
